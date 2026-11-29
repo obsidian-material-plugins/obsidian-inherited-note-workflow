@@ -11,7 +11,8 @@ Exclude it from creation templates/prefixes, timestamp seeds/synchronization,
 folder-note titles and automatic filename batches. Do not configure other
 plugins' exclusions as a side effect of Workflow loading or running.
 Run npm ci, npm run check, npm run build, and whitespace checks before publication.
-This is a local unpublished project. Do not initialize Git, create remotes, push, or release without user authorization.
+Preserve the published Community Directory mapping. Obtain user authorization
+before changing a remote, pushing, or releasing.
 
 Use Date Manager's date-fns grammar, timezone and numeric-output setting for
 initial timestamps. Preserve both textual and finite numeric provenance; compare

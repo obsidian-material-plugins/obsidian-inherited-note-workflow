@@ -2,7 +2,8 @@
 
 Create notes with inherited templates and date prefixes while preserving authored timestamps.
 
-This is an unreleased local implementation. It has no Community Directory entry or published release yet.
+Available for desktop Obsidian 1.13.0 and later. See the
+[Community Directory listing](https://community.obsidian.md/plugins/inherited-note-workflow).
 
 It works independently and may negotiate companion-integration/v1 with Quartz Workspace Sync.
 The coordinator must support that API before both plugins can run together; incompatible enabled coordinators pause this plugin.
