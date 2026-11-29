@@ -1,0 +1,116 @@
+{
+	"contract": "note-workflow/v1",
+	"cases": [
+		{
+			"id": "sparse-local",
+			"valid": true,
+			"scope": "local",
+			"input": {}
+		},
+		{
+			"id": "global-values",
+			"valid": true,
+			"scope": "global",
+			"input": {
+				"template-date-format": "DD.MM.YYYY",
+				"add-date-to-new-notes": false,
+				"new-note-template": "[[templates/note]]"
+			}
+		},
+		{
+			"id": "canonical-local-prefix",
+			"valid": true,
+			"scope": "local",
+			"input": {
+				"add-date-to-new-notes": true
+			}
+		},
+		{
+			"id": "local-format-wrong-scope",
+			"valid": false,
+			"scope": "local",
+			"input": {
+				"template-date-format": "DD.MM.YYYY"
+			}
+		},
+		{
+			"id": "boolean-must-not-coerce",
+			"valid": false,
+			"scope": "local",
+			"input": {
+				"add-date-to-new-notes": "false"
+			}
+		},
+		{
+			"id": "empty-template-blocks-inheritance",
+			"valid": true,
+			"scope": "local",
+			"input": {
+				"new-note-template": ""
+			}
+		},
+		{
+			"id": "plain-template-path-invalid",
+			"valid": false,
+			"scope": "local",
+			"input": {
+				"new-note-template": "templates/note"
+			}
+		},
+		{
+			"id": "authored-created-retained",
+			"valid": true,
+			"validation": "timestamp",
+			"owned": null,
+			"current": "authored",
+			"requested": "filename",
+			"expected": "authored"
+		},
+		{
+			"id": "owned-created-can-follow-rename",
+			"valid": true,
+			"validation": "timestamp",
+			"owned": "old",
+			"current": "old",
+			"requested": "new",
+			"expected": "new"
+		},
+		{
+			"id": "external-created-relinquishes-ownership",
+			"valid": true,
+			"validation": "timestamp",
+			"owned": "old",
+			"current": "external",
+			"requested": "new",
+			"expected": "external"
+		},
+		{
+			"id": "missing-created-can-be-seeded",
+			"valid": true,
+			"validation": "timestamp",
+			"owned": null,
+			"current": null,
+			"requested": "new",
+			"expected": "new",
+			"newNote": true
+		},
+		{
+			"id": "startup-missing-created-not-seeded",
+			"valid": true,
+			"validation": "timestamp",
+			"owned": null,
+			"current": null,
+			"requested": "new",
+			"expected": null
+		},
+		{
+			"id": "typed-numeric-provenance",
+			"valid": true,
+			"validation": "timestamp",
+			"owned": 123,
+			"current": "123",
+			"requested": 456,
+			"expected": "123"
+		}
+	]
+}

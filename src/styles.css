@@ -1,0 +1,9 @@
+@import '@obsidian-material-plugins/obsidian-ui/styles.css';
+
+.material-plugins-ui-0-1-1-preview-2 .inherited-workflow-effective {
+	margin-block-start: 0.4em;
+	color: var(--text-normal);
+	overflow-wrap: anywhere;
+	font-family: var(--font-interface);
+	white-space: pre-line;
+}

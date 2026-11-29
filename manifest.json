@@ -1,0 +1,10 @@
+{
+	"id": "inherited-note-workflow",
+	"name": "Inherited Note Workflow",
+	"version": "0.1.0",
+	"minAppVersion": "1.13.0",
+	"description": "Create notes with inherited templates and date prefixes while preserving authored timestamps.",
+	"author": "Material Plugins",
+	"authorUrl": "https://github.com/obsidian-material-plugins",
+	"isDesktopOnly": true
+}

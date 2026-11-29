@@ -1,0 +1,64 @@
+/* node_modules/@obsidian-material-plugins/obsidian-ui/styles.css */
+.material-plugins-ui-0-1-1-preview-4 {
+  --material-plugins-space: var(--size-4-2, 8px);
+  color: var(--text-normal);
+  font-family: var(--font-interface);
+}
+.material-plugins-ui-0-1-1-preview-4 .material-plugins-introduction,
+.material-plugins-ui-0-1-1-preview-4 .material-plugins-section-description {
+  color: var(--text-muted);
+}
+.material-plugins-ui-0-1-1-preview-4 .material-plugins-context {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--material-plugins-space) / 2);
+  margin-top: var(--material-plugins-space);
+  font-size: var(--font-ui-smaller);
+}
+.material-plugins-ui-0-1-1-preview-4 .material-plugins-error {
+  color: var(--text-error);
+  margin-top: var(--material-plugins-space);
+}
+.material-plugins-ui-0-1-1-preview-4 .material-plugins-error[hidden] {
+  display: none;
+}
+.material-plugins-ui-0-1-1-preview-4 .material-plugins-context[hidden] {
+  display: none;
+}
+.material-plugins-ui-0-1-1-preview-4.setting-item,
+.material-plugins-ui-0-1-1-preview-4 .setting-item {
+  flex-wrap: wrap;
+  gap: var(--material-plugins-space);
+}
+.material-plugins-ui-0-1-1-preview-4 .setting-item-info {
+  flex: 1 1 14rem;
+  min-width: 0;
+  max-block-size: max-content;
+}
+.material-plugins-ui-0-1-1-preview-4 .setting-item-control {
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.material-plugins-ui-0-1-1-preview-4 input[type=text],
+.material-plugins-ui-0-1-1-preview-4 select {
+  max-width: 100%;
+}
+.material-plugins-ui-0-1-1-preview-4 .material-plugins-context span {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 500px) {
+  .material-plugins-ui-0-1-1-preview-4 .setting-item,
+  .material-plugins-ui-0-1-1-preview-4.setting-item {
+    flex-wrap: wrap;
+    gap: var(--material-plugins-space);
+  }
+}
+
+/* src/styles.css */
+.material-plugins-ui-0-1-1-preview-2 .inherited-workflow-effective {
+  margin-block-start: 0.4em;
+  color: var(--text-normal);
+  overflow-wrap: anywhere;
+  font-family: var(--font-interface);
+  white-space: pre-line;
+}

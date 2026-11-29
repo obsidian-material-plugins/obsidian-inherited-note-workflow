@@ -1,0 +1,17 @@
+{
+	"name": "@obsidian-material-plugins/obsidian-ui",
+	"version": "0.1.1-preview.4",
+	"archive": "obsidian-material-plugins-obsidian-ui-0.1.1-preview.4.tgz",
+	"sha256": "7302a4de73e2de2487e823f6e0e3c8b3f2f7a8232961de6cce4258c23233628a",
+	"sourceRepository": "https://github.com/obsidian-material-plugins/plugin-toolkit",
+	"sourceRevision": "unreleased-local-snapshot",
+	"license": "0BSD",
+	"files": {
+		"package.json": "48f2f9fb6271dff9fb8e33a6e7afdb37a59e4bdf403f10d581c3c6dfaaf26aa5",
+		"src/index.mjs": "5f60c80c96f8a3a339475a0d1421b4d6aaf5d2eb57ac679d1f759e7bf4c6ab18",
+		"src/index.d.ts": "f8a2f08faf4aab88ea813153d42cf01656fbf36ee92edb86357b782004d0459b",
+		"styles.css": "d58a47a497ac07586b8b71fde34f1e6429293fdb9863222d44a8a80dd395bb3c",
+		"README.md": "ca783e9deb79fbc29832044026d41725f330bd3d213a98cd6b83e279be0687c9",
+		"LICENSE": "e43689ed5dbd460be77c4f8ecc14a1285671194f11f711520a7be8d8d6d847f7"
+	}
+}

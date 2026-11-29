@@ -1,0 +1,82 @@
+{
+	"contract": "companion-integration/v1",
+	"cases": [
+		{
+			"id": "absent-companion",
+			"valid": true,
+			"scenario": "absent",
+			"expected": "legacy-active"
+		},
+		{
+			"id": "disabled-companion",
+			"valid": true,
+			"scenario": "disabled",
+			"expected": "legacy-active"
+		},
+		{
+			"id": "api-version-one",
+			"valid": true,
+			"scenario": "compatible",
+			"expected": ["stop-legacy", "start-companion", "companion-active"]
+		},
+		{
+			"id": "incompatible-enabled-companion",
+			"valid": false,
+			"scenario": "version-mismatch",
+			"expected": ["stop-legacy", "conflict"]
+		},
+		{
+			"id": "wrong-identity",
+			"valid": false,
+			"scenario": "identity-mismatch",
+			"expected": ["stop-legacy", "conflict"]
+		},
+		{
+			"id": "failed-start-confirmed-stop",
+			"valid": false,
+			"scenario": "failed-start",
+			"expected": [
+				"stop-legacy",
+				"start-companion",
+				"stop-companion",
+				"start-legacy"
+			]
+		},
+		{
+			"id": "unconfirmed-stop",
+			"valid": false,
+			"scenario": "failed-stop",
+			"expected": "conflict-no-second-writer"
+		},
+		{
+			"id": "two-providers",
+			"valid": false,
+			"scenario": "multiple-providers",
+			"expected": "explicit-selection-required"
+		},
+		{
+			"id": "coordinator-starts-last",
+			"valid": true,
+			"scenario": "companion-already-active",
+			"expected": "do-not-start-legacy"
+		},
+		{
+			"id": "stale-claim",
+			"valid": false,
+			"scenario": "stale-release",
+			"expected": "retain-current-owner"
+		},
+		{
+			"id": "standalone-companion",
+			"valid": true,
+			"scenario": "coordinator-absent",
+			"expected": "companion-active"
+		},
+		{
+			"id": "coordinator-disabled",
+			"valid": true,
+			"scenario": "coordinator-unloads",
+			"expected": "companion-remains-active"
+		}
+	]
+}

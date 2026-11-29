@@ -1,0 +1,54 @@
+{
+	"name": "obsidian-inherited-note-workflow",
+	"version": "0.1.0",
+	"description": "Create notes with inherited templates and date prefixes while preserving authored timestamps.",
+	"main": "main.js",
+	"type": "module",
+	"license": "0BSD",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/obsidian-material-plugins/obsidian-inherited-note-workflow.git"
+	},
+	"homepage": "https://github.com/obsidian-material-plugins/obsidian-inherited-note-workflow",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "npm run typecheck && node esbuild.config.mjs production",
+		"bundle": "node esbuild.config.mjs production",
+		"typecheck": "tsc --noEmit --skipLibCheck",
+		"lint": "eslint src tests --max-warnings=0",
+		"format": "prettier . --check",
+		"format:write": "prettier . --write",
+		"test": "node --import tsx --test tests/*.test.ts",
+		"check": "npm run format && npm run typecheck && npm run lint && npm test",
+		"version": "node version-bump.mjs && git add manifest.json versions.json",
+		"check:standalone": "node scripts/check-standalone.mjs"
+	},
+	"engines": {
+		"node": ">=22.15.0",
+		"npm": ">=10.9.2"
+	},
+	"pluginContracts": {
+		"settings-note-convention": 1,
+		"note-workflow": 1,
+		"companion-integration": 1
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.39.4",
+		"@types/node": "^24.10.0",
+		"esbuild": "^0.25.5",
+		"eslint": "^9.39.4",
+		"eslint-config-prettier": "^10.1.8",
+		"eslint-plugin-obsidianmd": "^0.4.0",
+		"globals": "^17.6.0",
+		"obsidian": "latest",
+		"prettier": "^3.6.2",
+		"tsx": "^4.20.6",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.59.1",
+		"@obsidian-material-plugins/obsidian-ui": "file:vendor/obsidian-material-plugins-obsidian-ui-0.1.1-preview.4.tgz"
+	},
+	"dependencies": {
+		"@date-fns/tz": "1.5.0",
+		"date-fns": "4.4.0"
+	}
+}
